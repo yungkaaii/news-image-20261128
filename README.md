@@ -6,29 +6,41 @@ sum up 28 November's world news in one image.
 
 ## The image
 
-`poster.png` (1024×1024 PNG, 186 KB) is a newspaper front page,
+`poster.png` (1024×1024 PNG, 205 KB) is a newspaper front page,
 **The World Dispatch**, drawn at build time with Python/PIL from
 verified reporting of Saturday 28 November 2026:
 
 - **Lead story:** the blast beside a school in Kunar, Afghanistan,
   that killed seven pupils and injured up to 99 people.
-- **Top stories (8):** Ukraine's record drone night and Black Sea
-  ceasefire offer; the Houthi missile intercepted over Riyadh; the
-  Israeli strike that killed two MSF staff in Gaza; Labor losing
-  Victoria after 12 years; Taiwan voting under Chinese military
-  pressure; Germany's record €556bn budget; the Kenyan cult leader
-  convicted over 123 deaths; the helicopter crash in Peru.
-- **The World in Brief (31 items):** Spain's snap election, the US
-  disabling a ship in the Gulf of Oman, Myanmar, Somalia, Kuwait,
-  Canada, the UK, the US, Argentina, Uganda, South Sudan, Lebanon,
-  markets, Brazil, India, Russia, France, the Canary Islands, Japan,
-  South Korea, OPEC, space, technology, Sudan, Israel, Turkey, and
-  sport — **40 stories across 12 regions** in total.
+- **Top stories (8):** Ukraine's near-record drone night; the Houthi
+  missile intercepted over Riyadh; strikes on Sanaa wounding 13;
+  Labor losing Victoria after 12 years; Taiwan voting under Chinese
+  military pressure; three Afghans stabbed on a Bavaria train; two
+  al-Shabaab leaders killed in a raid in Hiiraan; the tribunal
+  rejecting a bid to halt Falklands oil drilling.
+- **Where it happened:** a dotted world map with numbered pins for
+  the nine top stories, matching the numbers on each story.
+- **The day in UTC:** a timeline strip with six verified times —
+  05:30 Kunar blast, 06:30 ship seized off Yemen, 07:00 Victoria
+  polls close, 08:00 Taiwan polls close, 14:00 Erdoğan meets the
+  Greek president, 16:51 UK confirms the DWP cyber-attack.
+- **The World in Brief (31 items):** Spain, Iran, Myanmar, Somalia,
+  Kuwait, the UK, the US, Greece, Nigeria, South Sudan, Yemen, the
+  Middle East, markets, Chile, India, Ukraine, the Canary Islands,
+  North Korea, Taiwan, Japan, South Korea, OPEC, space, technology,
+  Sudan, Israel, Turkey, sport, and Costa Rica — **40 stories
+  across 14 regions** in total.
+- **Date check:** a box naming three big Friday stories left out on
+  purpose — the Gaza strike that killed two MSF staff, Uganda's
+  Ebola vaccine trial launch, and Germany's €556bn budget, all
+  Friday 27 November. Every story on the page happened or was first
+  reported on Saturday 28 November 2026. Sources: AP, Reuters,
+  BBC, AFP, NYT, and others.
 - **Markets strip:** the 28 November closes (S&P 500 +1.60%,
   Nasdaq +2.31%, FTSE 100 +0.84%, VIX −11.16%).
-- **Date check** in the footer: every story happened or was first
-  reported on Saturday 28 November 2026. Sources: AP, Reuters,
-  BBC, AFP, NYT.
+
+Every story was audited against its source before drawing; the audit
+list lives outside the repo (see the builder's notes).
 
 ## The program
 
